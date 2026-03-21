@@ -1,87 +1,280 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="ja">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="google-site-verification" content="BtBII3918J1J9BnNiNfjVaPn0QXfIj5xoi1G_8qtFk4" />
-  <title>GRVT 登録 紹介コード | powercode</title>
-  <meta name="description" content="GRVTの登録時に入力できる紹介コードと公式登録リンクを掲載しています。おすすめ・勧誘は行いません。" />
-  <meta name="robots" content="index,follow" />
-  <style>
-    body {
-      margin: 0;
-      min-height: 100vh;
-      display: grid;
-      place-items: center;
-      background: #0b0b0b;
-      color: #ffd400;
-      font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
-    }
-    .card {
-      background: rgba(255,212,0,0.06);
-      border: 1px solid rgba(255,212,0,0.25);
-      border-radius: 16px;
-      padding: 28px;
-      width: min(720px, 92%);
-      text-align: center;
-    }
-    h1 { margin-top: 0; }
-    .box {
-      display: flex;
-      gap: 10px;
-      justify-content: center;
-      margin: 12px 0;
-      flex-wrap: wrap;
-    }
-    .value {
-      padding: 12px 14px;
-      border: 1px solid rgba(255,212,0,0.3);
-      border-radius: 10px;
-      background: rgba(0,0,0,0.4);
-      font-family: monospace;
-    }
-    button, a.btn {
-      padding: 12px 14px;
-      border-radius: 10px;
-      border: none;
-      font-weight: 700;
-      cursor: pointer;
-      background: #ffd400;
-      color: #0b0b0b;
-      text-decoration: none;
-    }
-    .note {
-      margin-top: 18px;
-      font-size: 12px;
-      opacity: .8;
-    }
-  </style>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    
+    <!-- Canonical URL: Vercel 주소를 표준으로 설정 -->
+    <link rel="canonical" href="https://grvt-referral-jp.vercel.app/" />
+
+    <meta name="google-site-verification" content="BtBII3918J1J9BnNiNfjVaPn0QXfIj5xoi1G_8qtFk4" />
+    <title>GRVT 登録 紹介コード | powercode</title>
+    <meta name="description" content="GRVT(Gravity)の登録時に入력できる紹介コード 'powercode' と公式登録リンクを掲載しています。zkSyncベースの次世代ハイブリッド取引所ガイド。" />
+    <meta name="robots" content="index,follow" />
+
+    <!-- Open Graph / SNS 공유용 -->
+    <meta property="og:title" content="GRVT 登録 紹介コード | powercode">
+    <meta property="og:description" content="GRVT登録用招待コード: powercode. 次世代ハイブリッド取引所へのアクセスはこちら。">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://grvt-referral-jp.vercel.app/">
+
+    <style>
+        :root {
+            --grvt-black: #0A0A0A;
+            --neon-green: #00FFA3; 
+            --soft-green: rgba(0, 255, 163, 0.08);
+            --text-gray: #94A3B8;
+            --white: #FFFFFF;
+            --card-bg: #121212;
+        }
+
+        body {
+            margin: 0;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: var(--grvt-black);
+            color: var(--white);
+            font-family: 'Inter', -apple-system, 'Segoe UI', Roboto, sans-serif;
+            padding: 20px;
+        }
+
+        .card {
+            background: var(--card-bg);
+            border: 1px solid #222;
+            border-radius: 35px;
+            padding: 45px 30px;
+            width: 100%;
+            max-width: 460px;
+            text-align: center;
+            box-shadow: 0 25px 60px rgba(0, 255, 163, 0.03);
+            position: relative;
+            overflow: hidden;
+        }
+
+        /* 상단 장식 요소 */
+        .card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 4px;
+            background: linear-gradient(90deg, transparent, var(--neon-green), transparent);
+        }
+
+        .icon-box {
+            font-size: 3.2rem;
+            margin-bottom: 20px;
+            display: inline-block;
+            filter: drop-shadow(0 0 10px rgba(0, 255, 163, 0.3));
+            animation: float 3s ease-in-out infinite;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+
+        h1 {
+            font-size: 1.7rem;
+            font-weight: 800;
+            margin-bottom: 10px;
+            color: var(--neon-green);
+            letter-spacing: -0.8px;
+        }
+
+        .subtitle {
+            font-size: 0.95rem;
+            color: var(--text-gray);
+            margin-bottom: 35px;
+            line-height: 1.5;
+        }
+
+        /* 코드 박스 영역 */
+        .code-container {
+            background: var(--soft-green);
+            border: 1.5px solid rgba(0, 255, 163, 0.2);
+            border-radius: 24px;
+            padding: 30px 20px;
+            margin-bottom: 25px;
+            transition: 0.3s;
+        }
+
+        .code-container:hover {
+            border-color: var(--neon-green);
+            background: rgba(0, 255, 163, 0.12);
+        }
+
+        .code-label {
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            color: var(--neon-green);
+            margin-bottom: 12px;
+            display: block;
+            font-weight: 700;
+        }
+
+        .code-value {
+            font-size: 2.2rem;
+            font-weight: 900;
+            color: var(--white);
+            display: block;
+            margin-bottom: 20px;
+            letter-spacing: 1px;
+            font-family: 'JetBrains Mono', 'Monaco', monospace;
+        }
+
+        .copy-btn {
+            background: var(--neon-green);
+            color: var(--grvt-black);
+            border: none;
+            padding: 14px 40px;
+            border-radius: 50px;
+            font-weight: 800;
+            font-size: 0.95rem;
+            cursor: pointer;
+            transition: 0.3s;
+            box-shadow: 0 8px 20px rgba(0, 255, 163, 0.2);
+        }
+
+        .copy-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 12px 25px rgba(0, 255, 163, 0.4);
+        }
+
+        .join-link {
+            display: block;
+            background: #222;
+            color: var(--white);
+            text-decoration: none;
+            padding: 20px;
+            border-radius: 22px;
+            font-weight: 700;
+            margin-top: 15px;
+            transition: 0.3s;
+            border: 1px solid #333;
+        }
+
+        .join-link:hover {
+            background: var(--white);
+            color: var(--grvt-black);
+            transform: translateY(-2px);
+        }
+
+        /* GRVT 설명 섹션 */
+        .info-section {
+            text-align: left;
+            background: rgba(255, 255, 255, 0.03);
+            border-radius: 24px;
+            padding: 25px;
+            margin-top: 35px;
+            border: 1px solid #1A1A1A;
+        }
+
+        .info-section h2 {
+            font-size: 1.05rem;
+            color: var(--neon-green);
+            margin-top: 0;
+            margin-bottom: 12px;
+            display: flex;
+            align-items: center;
+        }
+
+        .info-section h2::before {
+            content: '●';
+            font-size: 0.6rem;
+            margin-right: 8px;
+        }
+
+        .info-section p {
+            font-size: 0.88rem;
+            line-height: 1.7;
+            color: #CBD5E1;
+            margin-bottom: 0;
+        }
+
+        footer {
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid #1A1A1A;
+        }
+
+        .update-date {
+            font-size: 0.75rem;
+            color: #475569;
+            letter-spacing: 0.5px;
+        }
+
+        /* 토스트 알림 */
+        #toast {
+            position: fixed;
+            bottom: 40px;
+            background: var(--neon-green);
+            color: var(--grvt-black);
+            padding: 12px 30px;
+            border-radius: 50px;
+            font-size: 0.9rem;
+            font-weight: 800;
+            opacity: 0;
+            transform: translateY(20px);
+            transition: 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            pointer-events: none;
+            z-index: 100;
+        }
+
+        #toast.show {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
 </head>
 <body>
-  <div class="card">
-    <h1>GRVT 登録 紹介コード</h1>
-    <p>本ページは紹介コードと登録リンクのみを掲載する情報ページです。</p>
 
-    <div class="box">
-      <div class="value" id="code">powercode</div>
-      <button onclick="copyCode()">コピー</button>
+<div class="card">
+    <div class="icon-box">🟢</div>
+    <h1>GRVT 紹介コード</h1>
+    <p class="subtitle">zkSyncベースの次世代取引所。<br>招待コード <b>powercode</b> で特典を獲得。</p>
+
+    <div class="code-container">
+        <span class="code-label">Invite Code</span>
+        <span class="code-value" id="code">powercode</span>
+        <button class="copy-btn" onclick="copyCode()">コードをコピー</button>
     </div>
 
-    <div class="box">
-      <div class="value">https://grvt.io/?ref=powercode</div>
-      <a class="btn" href="https://grvt.io/?ref=powercode" target="_blank">登録ページへ</a>
+    <a class="join-link" href="https://grvt.io/?ref=powercode" target="_blank">
+        GRVT 公式サイトへ 🚀
+    </a>
+
+    <div class="info-section">
+        <h2>What is GRVT?</h2>
+        <p>
+            GRVT(Gravity)は、zkSyncエコシステムの次世代ハイブリッド取引所(HEX)です。
+            CEXの使いやすさとDEXのセキュリティを融合し、高速な取引と自己管理(Self-custody)を同時に実現します。
+        </p>
     </div>
 
-    <div class="note">
-      ※ 本ページは紹介コード情報の提示を目的としています。
-    </div>
-  </div>
+    <footer>
+        <p class="update-date">Last Updated: March 21, 2026</p>
+    </footer>
+</div>
+
+<div id="toast">Copied to clipboard! ✨</div>
 
 <script>
 function copyCode() {
-  navigator.clipboard.writeText("powercode");
-  alert("コピーしました");
+    const code = "powercode";
+    navigator.clipboard.writeText(code).then(() => {
+        const toast = document.getElementById('toast');
+        toast.classList.add('show');
+        setTimeout(() => {
+            toast.classList.remove('show');
+        }, 2500);
+    });
 }
 </script>
+
 </body>
 </html>
